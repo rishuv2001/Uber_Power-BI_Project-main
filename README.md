@@ -1,7 +1,8 @@
-# 🚖 Uber Power BI Dashboard – Business Analytics Project
+# 🚖 Uber Ride Operations & Revenue Analytics Dashboard | Microsoft Power BI
 
-An end-to-end **Power BI analytics dashboard** designed to analyze Uber ride data and deliver actionable insights across **bookings, revenue, vehicles, customers, and locations**.  
-This project focuses on **business-driven analytics**, data modeling, DAX calculations, and professional dashboard design.
+- Built an interactive Power BI dashboard analyzing **150,000+ Uber ride records**, delivering insights into revenue, ride operations, customer behavior, fleet utilization, and demand trends.
+- Designed a **Star Schema** data model and developed advanced **DAX measures** for Revenue Analysis, MoM Growth, Lost Revenue, Cancellation Rate, Revenue per KM, and Customer Reliability KPIs.
+- Developed a six-page business intelligence solution with dynamic navigation, collapsible filter panels, heatmaps, and location-based analytics to support operational optimization and strategic decision-making.
 
 ---
 
